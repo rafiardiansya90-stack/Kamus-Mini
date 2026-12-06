@@ -69,13 +69,13 @@ private String cari(String kata) throws KataTidakAdaException {
 ### 1. Tampilan awal
 ![Tampilan awal](screenshots/1-tampilan-awal.png)
 
-### 2. Kata ditemukan (`book` → `buku`)
+### 2. Kata ditemukan (`white` → `putih`)
 ![Kata ditemukan](screenshots/2-kata-ditemukan.png)
 
-### 3. Kata ditemukan (`computer` → `komputer`)
+### 3. Kata ditemukan (`flower` → `bunga`)
 ![Kata ditemukan 2](screenshots/3-kata-ditemukan-2.png)
 
-### 4. Kata tidak ada di kamus (`laptop`)
+### 4. Kata tidak ada di kamus (`university`)
 ![Kata tidak ada](screenshots/4-kata-tidak-ada.png)
 
 ### 5. Input kosong
